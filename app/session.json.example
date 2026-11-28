@@ -1,0 +1,12 @@
+{
+ "user_id": "YOUR_USER_ID",
+ "red_id": "YOUR_RED_ID",
+ "nickname": "YOUR_NICKNAME",
+ "desc": "",
+ "fans": 0,
+ "follows": 0,
+ "collected": 0,
+ "device_password": "FILL_ME",
+ "gender": 0,
+ "location": ""
+}

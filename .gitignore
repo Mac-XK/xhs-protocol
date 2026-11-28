@@ -1,0 +1,20 @@
+# ==== 凭证 / 登录态（绝不上传）====
+web_session.txt
+app/session.json
+app/profile.json
+app/device.json
+
+# ==== 运行时缓存 ====
+live_shield.json
+shield_cache.json
+shield_pool.json
+qr/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+
+# ==== 日志 ====
+*.log

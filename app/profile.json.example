@@ -1,0 +1,13 @@
+{
+ "common_params": {
+  "SUE": "1",
+  "active_ctry": "CN",
+  "app_id": "ECFAAF02",
+  "build": "9550815",
+  "deviceId": "FILL_YOUR_DEVICE_UUID",
+  "did": "FILL_DID",
+  "gid": "FILL_GID",
+  "sid": "session.FILL_SID",
+  "id_token": "FILL_ID_TOKEN"
+ }
+}
